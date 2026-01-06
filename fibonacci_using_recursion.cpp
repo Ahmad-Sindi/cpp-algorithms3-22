@@ -2,7 +2,7 @@
 using namespace std;
 
 /*
- * Algorithm Challenge & Problem Solving Level 3 - Challenge #21 Fibonacci Series Using Recursion
+ * Algorithm Challenge & Problem Solving Level 3 - Challenge #22 Fibonacci Series Using Recursion
  *
  * This program prints the Fibonacci sequence using a recursive approach.
  *
